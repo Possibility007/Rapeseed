@@ -1,0 +1,2 @@
+The hardware control and communication-related code in the paper "A Truss-type Field Phenotyping Platform Combining Beidou Georeferencing for In-situ Monitoring of Individual Rapeseed in Multi-growth Stages"
+"frame_motion_track" is the motion control function package; "serial_talk" is the serial communication package.
